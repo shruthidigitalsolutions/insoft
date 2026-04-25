@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="aboutGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#ff80bf" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 440Q220 360 420 420T840 430Q1040 440 1200 400V800H0Z" fill="url(#aboutGrad)"/>
+  <path d="M0 520Q180 450 392 510T820 500Q980 490 1200 470V800H0Z" fill="#ffffff" fill-opacity="0.12"/>
+  <circle cx="200" cy="190" r="100" fill="#ffffff" fill-opacity="0.16"/>
+  <circle cx="980" cy="260" r="90" fill="#45d7ff" fill-opacity="0.14"/>
+  <path d="M150 640C210 590 290 560 360 580C430 600 510 650 590 640C670 630 750 580 820 590C890 600 970 670 1040 680" fill="none" stroke="#ffffff" stroke-width="3" stroke-opacity="0.15"/>
+</svg>
